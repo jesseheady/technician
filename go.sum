@@ -1,5 +1,5 @@
-github.com/adhocore/gronx v1.20.10 h1:PGVp4UCnVYXMbjBuJ2/vjNWwcQzEKUwRtyWHgQqQOCs=
-github.com/adhocore/gronx v1.20.10/go.mod h1:7oUY1WAU8rEJWmAxXR2DN0JaO4gi9khSgKjiRypqteg=
+github.com/adhocore/gronx v1.20.11 h1:FMy4OFtmx4+yeXwf2pRu4oAir3biH5xMHRfNzbGOCts=
+github.com/adhocore/gronx v1.20.11/go.mod h1:7oUY1WAU8rEJWmAxXR2DN0JaO4gi9khSgKjiRypqteg=
 github.com/aws/aws-sdk-go-v2 v1.48.1 h1:j6ro6IvbxUe8BCulc/6uWMrhmx6+i5HNIc1GZEJRT9k=
 github.com/aws/aws-sdk-go-v2 v1.48.1/go.mod h1:HP8Jzg1FDurJomtx40YM0eiLoJrwjjZ9X+4BNpy4OXc=
 github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.28 h1:/LppjvqoI0KYB6gDrG/b77okSNPrVJI7CJtK5ITYoZ0=
