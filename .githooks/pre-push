@@ -61,7 +61,7 @@ else
     require_docker
     docker run --rm --entrypoint amtool \
         -v "$REPO_ROOT/prometheus:/work" -w /work \
-        prom/alertmanager:v0.35.0@sha256:e638797febd034838eca8b98cdbd46f951e9bf7f178777aa8669167406a9946c check-config alertmanager.yml
+        prom/alertmanager:v0.35.1@sha256:4e3d029e69c7f61dd53a2b31a3dc427a2b81736cffca185c0854075e07969e36 check-config alertmanager.yml
 fi
 
 if command -v go-licenses >/dev/null 2>&1; then
