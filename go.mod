@@ -1,6 +1,6 @@
 module github.com/jesseheady/technician
 
-go 1.26.12
+go 1.27.4
 
 require (
 	github.com/adhocore/gronx v1.20.14
