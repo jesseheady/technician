@@ -149,6 +149,9 @@ jobs:
       - name: golangci-lint
         run: golangci-lint run --timeout=5m ./...
 
+      - name: Release version references
+        run: scripts/check-release-version.sh
+
   renovate-config:
     name: Renovate config
     runs-on: ubuntu-latest

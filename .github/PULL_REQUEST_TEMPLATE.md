@@ -1,3 +1,5 @@
+<!-- Title must be a conventional commit (feat:, fix:, docs:, chore(deps): ...). It becomes the squash commit subject that sets the next release version. -->
+
 ## What changed and why
 
 <!-- Describe the change and the motivation. Link issues: Closes #123 -->

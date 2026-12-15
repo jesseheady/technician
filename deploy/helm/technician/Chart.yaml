@@ -5,9 +5,9 @@ description: |
   renders one Deployment + Service per origin, each with a distinct ORIGIN_ID.
   Scale by adding origins, not by raising replica count.
 type: application
-version: 0.2.0
+version: 0.2.0 # x-release-please-version
 # appVersion tracks the technician image tag this chart was last validated against.
-appVersion: "v0.2.0"
+appVersion: "v0.2.0" # x-release-please-version
 keywords:
   - monitoring
   - synthetic

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "release-type": "go",
+  "include-component-in-tag": false,
+  "include-v-in-tag": true,
+  "bump-minor-pre-major": true,
+  "packages": {
+    ".": {
+      "package-name": "technician",
+      "changelog-path": "CHANGELOG.md",
+      "extra-files": [
+        {
+          "type": "generic",
+          "path": "deploy/helm/technician/Chart.yaml"
+        },
+        {
+          "type": "generic",
+          "path": "deploy/cloudformation/ecs-fargate.yaml"
+        },
+        {
+          "type": "generic",
+          "path": ".env.example"
+        }
+      ]
+    }
+  }
+}
