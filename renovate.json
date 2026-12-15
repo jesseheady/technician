@@ -164,6 +164,16 @@
       "automerge": false
     },
     {
+      "description": "Builder image digest updates get their own branch. In the go toolchain group a digest lands on the minor branch, which never automerges, so a patched golang image waited for review",
+      "matchDepNames": [
+        "golang"
+      ],
+      "matchUpdateTypes": [
+        "digest"
+      ],
+      "groupName": "go builder image"
+    },
+    {
       "description": "Renovate leaves the go directive alone by default; bump it so the go toolchain group moves both halves",
       "matchManagers": [
         "gomod"
@@ -185,6 +195,7 @@
       "groupName": "playwright"
     }
   ],
+  "osvVulnerabilityAlerts": true,
   "vulnerabilityAlerts": {
     "enabled": true,
     "labels": [
