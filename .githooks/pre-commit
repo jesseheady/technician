@@ -131,6 +131,11 @@ if staged | grep -qx 'renovate\.json'; then
     fi
 fi
 
+echo "==> release version references"
+if staged | grep -qE '^(\.release-please-manifest\.json|deploy/|\.env\.example)'; then
+    scripts/check-release-version.sh
+fi
+
 echo "==> shellcheck"
 SH_FILES=$(staged | grep -E '(\.sh$|^\.githooks/)' || true)
 if [ -n "$SH_FILES" ]; then
