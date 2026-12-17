@@ -3,7 +3,7 @@ module github.com/jesseheady/technician
 go 1.26.12
 
 require (
-	github.com/adhocore/gronx v1.20.15
+	github.com/adhocore/gronx v1.20.17
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.29
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.118.0
